@@ -1,7 +1,7 @@
 import telebot
 from logic import detect_bird
 
-bot = telebot.TeleBot('8741591017:AAEPxJfhlKjvAPNVTmG06Z8cyVEo9doNQ9M')
+bot = telebot.TeleBot('Токен')
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
